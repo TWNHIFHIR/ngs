@@ -7,7 +7,7 @@ Description: "臺灣衛生福利部中央健康保險署「案件分類」代碼
 * ^caseSensitive = true
 * ^content = #complete
 * ^date = "2025-04-30"
-* ^version = "1.0.2"
+* ^version = "1.2.0"
 * ^experimental = false
 
 * #01 "西醫一般案件"
