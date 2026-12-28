@@ -39,13 +39,13 @@ Description:    "次世代基因定序檢測-Bundle TWNGS Profile說明本IG如�
 * entry[patient].resource 1..1 MS
 * entry[patient].resource only PatientTWNGS
 
-* entry[hosp-organization] ^short = "醫事機構-Organization TWNGS"
+* entry[hosp-organization] ^short = "健保署基礎-醫事機構(Organization TWNHIBASE)"
 * entry[hosp-organization].resource 1..1 MS
-* entry[hosp-organization].resource only OrganizationTWNGS
+* entry[hosp-organization].resource only OrganizationTWNHIBASE
 
-* entry[gene-organization] ^short = "基因檢測機構-Organization Gene TWNGS"
+* entry[gene-organization] ^short = "健保署基礎-基因檢測機構(Organization Gene TWNHIBASE)"
 * entry[gene-organization].resource 1..1 MS
-* entry[gene-organization].resource only OrganizationGeneTWNGS
+* entry[gene-organization].resource only OrganizationGeneTWNHIBASE
 
 * entry[observation] ^short = "基因資訊-Observation TWNGS"
 * entry[observation].resource 1..1 MS

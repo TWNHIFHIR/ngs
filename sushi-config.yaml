@@ -9,7 +9,7 @@ name: TWNGS
 title: 臺灣次世代基因定序檢測實作指引
 description: 臺灣次世代基因定序檢測實作指引(TWNGS IG)
 status: active # draft | active | retired | unknown
-version: 1.0.1
+version: 1.0.2
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2024+
 releaseLabel: ci-build
@@ -29,6 +29,10 @@ dependencies:
     id: TWCore
     uri: https://twcore.mohw.gov.tw/ig/twcore/ImplementationGuide/tw.gov.mohw.twcore
     version: 0.3.2
+   tw.gov.mohw.nhi.base:
+    id: TWNHIBASE
+    uri: https://nhicore.nhi.gov.tw/base/ImplementationGuide/tw.gov.mohw.nhi.base
+    version: 1.1.0
    hl7.fhir.uv.genomics-reporting:
     id: GenomicsReporting
     uri: http://hl7.org/fhir/uv/genomics-reporting/ImplementationGuide/hl7.fhir.uv.genomics-reporting

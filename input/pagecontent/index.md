@@ -3,18 +3,26 @@
 </div>
 
 <div class="bg-warning" style="ol { counter-reset: item } li { display: block } li:before { content: counters（item, ">
-因考量實作需求，於2025/9/1異動以下內容：
-    <ol>  
-        <li>修改<a href="StructureDefinition-Bundle-twngs.html">Profile: 次世代基因定序檢測-Bundle TWNGS</a>：<code>identifier</code>欄位調整為填入「NGS檢測編號(VPN取號)」，以符合健保署業務作業。</li>
-        <li>修改<a href="StructureDefinition-Observation-twngs.html">Profile: 基因資訊-Observation TWNGS</a>：<code>identifier</code>欄位調整為填入「流水號」，以符合健保署業務作業。</li>
-	</ol>
-    請留意這些異動，以避免影響您的實作。
+本IG於2026/12/28異動以下內容：
+    <ol>
+        <li>新增繼承「健保署基礎實作指引（TWNHIBASE）1.1.0」，機構與病人資料改採其共用Profile。</li>
+        <li>醫事機構改用<a href="https://build.fhir.org/ig/TWNHIFHIR/base/en/StructureDefinition-Organization-twnhibase.html">Profile: 健保署基礎-醫事機構(Organization TWNHIBASE)</a>，取代原「醫事機構-Organization TWNGS」：
+            <ul>
+                <li><code>identifier.system</code><strong>須改填</strong><code>https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/organization-identifier-tw</code>（原為<code>https://nhicore.nhi.gov.tw/ngs/CodeSystem/organization-identifier-tw</code>）。</li>
+                <li>本IG不再收錄「NHI-特約醫事機構」代碼系統及值集，改用上述Profile所綁定的值集。</li>
+            </ul>
+        </li>
+        <li>基因檢測機構改用<a href="https://build.fhir.org/ig/TWNHIFHIR/base/en/StructureDefinition-Organization-gene-twnhibase.html">Profile: 健保署基礎-基因檢測機構(Organization Gene TWNHIBASE)</a>，取代原「基因檢測機構-Organization Gene TWNGS」；<code>identifier</code>填寫方式不變。</li>
+        <li>配合上述調整，Bundle、Composition、DiagnosticReport、Observation、DocumentReference及ServiceRequest TWNGS所參照的機構Profile同步更新。其中DocumentReference的<code>author</code>及ServiceRequest的<code>requester</code>，機構類型由TW Core Organization改為健保署基礎機構Profile。</li>
+        <li>修改<a href="StructureDefinition-Patient-twngs.html">Profile: 病人資訊-Patient TWNGS</a>：改為繼承「健保署基礎-病人(Patient TWNHIBASE)」，身分證號與性別的一致性檢核改由該Profile定義，檢核邏輯不變。</li>
+    </ol>
 </div>
+
 
 ### 專案介紹
 <div  style="padding-left: 10px;"> 
 
-<p>臺灣健保次世代基因定序實作指引(Taiwan NHI Next Generation Sequencing Implementation Guide，簡稱TWNGS IG)採用HL7® FHIR® standard（Fast Healthcare Interoperability Resources）IG建置方法，在FHIR R4.0.1之標準基礎上，繼承TW Core IG V0.3.2 (2024-12-12)，進一步定義適用於「次世代基因定序」資料需求的Resources（類似資料表）、其中的資料項目（意即欄位）、基數（意即0..1、0..*、1..1或1..*）及資料類型（文字、日期時間、代碼等）等。</p>
+<p>臺灣健保次世代基因定序實作指引(Taiwan NHI Next Generation Sequencing Implementation Guide，簡稱TWNGS IG)採用HL7® FHIR® standard（Fast Healthcare Interoperability Resources）IG建置方法，在FHIR R4.0.1之標準基礎上，繼承TW Core IG V0.3.2 (2024-12-12)及健保署基礎實作指引(TWNHIBASE) V1.1.0，進一步定義適用於「次世代基因定序」資料需求的Resources（類似資料表）、其中的資料項目（意即欄位）、基數（意即0..1、0..*、1..1或1..*）及資料類型（文字、日期時間、代碼等）等。</p>
 
 </div>
 

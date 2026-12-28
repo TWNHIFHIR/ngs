@@ -13,7 +13,7 @@ INFORMATION: ValueSet.where(id = 'nhi-organization'): The value set expansion is
 
 # http://www.genenames.org之代碼系統因THO並未定義其代碼，所以HL7 validator 無法辨識此代碼系統。但這些代碼系統已被檢查過，其identifiers是正確的。（WARNING後方的藍色字樣(1 uses) 是指WARNING在此Profile中有被使用到）
 %Unable to provide support for code system http://www.genenames.org
-%Unable to check whether the code is in the value set 'https://nhicore.nhi.gov.tw/ngs/ValueSet/hgnc-vs|1.0.1' because the code system http://www.genenames.org was not found%
+%Unable to check whether the code is in the value set 'https://nhicore.nhi.gov.tw/ngs/ValueSet/hgnc-vs|1.0.2' because the code system http://www.genenames.org was not found%
 %A definition for CodeSystem 'http://www.genenames.org' could not be found, so the code cannot be validated%
 
 # 本IG中並未使用到SNOMED CT代碼，此WARNING並不影響驗證。（WARNING後方的藍色字樣(1 uses) 是指WARNING在此Profile中有被使用到）
@@ -41,5 +41,22 @@ WARNING: StructureDefinition/ServiceRequest-twngs: StructureDefinition.snapshot.
 # TW Core最新版代碼尚不完整，故仍先使用原0.3.2版。
 % The ImplementationGuide uses package tw.gov.mohw.twcore#0.3.2%
 
-# 邏輯模型的mapping，不影響驗證。
-% The html source has duplicate anchor Ids%
+# CodeSystem及ValueSet尚未指定OID，僅影響以OID為基礎之術語系統（如CDA），不影響驗證。
+%should have an OID assigned to cater for possible use with OID based terminology systems%
+
+# 相依套件帶入同一術語或擴充的多個版本，Publisher會自行選用其中一版，不影響驗證。
+%There are multiple different potential matches for the url%
+
+# LOINC將81254-5定義為名稱型（Nom）結果，故Publisher建議使用CodeableConcept。本IG與HL7 Genomics Reporting IG 3.0.0之variant Profile（exact-start-end）一致，採用Range表示基因變異的起始與終止位置，不影響驗證。
+%The LOINC code 81254-5 ('Genomic allele start-end') is for a coded result%
+%The profile fixes the LOINC code 81254-5 ('Genomic allele start-end'), which is for a coded result%
+
+# 提示Resource可指定OID。OID主要供CDA等以OID為基礎之系統使用，本IG以URL（canonical）識別，不影響驗證。
+%could usefully have an OID assigned%
+
+# Composition.type使用健保「申報類別」代碼，FHIR文件類型代碼值集僅為建議使用（preferred），並非強制，不影響驗證。
+%None of the codings provided are in the value set 'FHIR Document Type Codes'%
+
+# 以下擴充已標示為deprecated，係繼承自FHIR R4核心規格（maxValueSet）及TW Core（regex），非本IG所定義，不影響驗證。
+%The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|%
+%The extension http://hl7.org/fhir/StructureDefinition/regex|%

@@ -2,7 +2,7 @@ Instance: CapabilityStatementTWNGSClient
 InstanceOf: CapabilityStatement
 Usage: #definition
 * url = "https://nhicore.nhi.gov.tw/ngs/CapabilityStatement/CapabilityStatementTWNGSClient"
-* version = "1.0.1"
+* version = "1.0.2"
 * name = "CapabilityStatementTWNGSClient"
 * title = "臺灣次世代基因定序檢測-用戶端(TWNGS Client)"
 * status = #active
@@ -121,8 +121,8 @@ Usage: #definition
 * rest.resource[=].referencePolicy = #resolves
 
 * rest.resource[+].type = #Organization
-* rest.resource[=].supportedProfile[0] = "https://nhicore.nhi.gov.tw/ngs/StructureDefinition/Organization-twngs"
-* rest.resource[=].supportedProfile[+] = "https://nhicore.nhi.gov.tw/ngs/StructureDefinition/Organization-gene-twngs"
+* rest.resource[=].supportedProfile[0] = "https://nhicore.nhi.gov.tw/base/StructureDefinition/Organization-twnhibase"
+* rest.resource[=].supportedProfile[+] = "https://nhicore.nhi.gov.tw/base/StructureDefinition/Organization-gene-twnhibase"
 * rest.resource[=].interaction[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
@@ -178,7 +178,7 @@ Usage: #definition
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
     <h2 id=\"title\">臺灣次世代基因定序檢測-用戶端(TWPAS Client)</h2>
     <ul>
-        <li>實作指引版本：1.0.1</li>
+        <li>實作指引版本：1.0.2</li>
         <li>FHIR版本：4.0.1</li>
         <li>支援格式：<code>json</code></li>
         <li>發佈日：2025-04-30</li>
@@ -293,8 +293,8 @@ Usage: #definition
                 <tr>
                     <td>Organization</td>
                     <td>支援的Profiles<br />\u00a0\u00a0
-                        <a href=\"StructureDefinition-Organization-twngs.html\">醫事機構-Organization twngs</a><br />\u00a0\u00a0
-                        <a href=\"StructureDefinition-Organization-gene-twngs.html\">基因檢測機構-Organization Gene twngs</a><br />
+                        <a href=\"https://build.fhir.org/ig/TWNHIFHIR/base/en/StructureDefinition-Organization-twnhibase.html\">健保署基礎-醫事機構(Organization TWNHIBASE)</a><br />\u00a0\u00a0
+                        <a href=\"https://build.fhir.org/ig/TWNHIFHIR/base/en/StructureDefinition-Organization-gene-twnhibase.html\">健保署基礎-基因檢測機構(Organization Gene TWNHIBASE)</a><br />
                     </td>
                     <td>y</td>
                     <td>y</td>
@@ -551,8 +551,8 @@ Usage: #definition
                 <p />
                 <div class=\"row\">
                     <div class=\"col-6\"><span class=\"lead\">支援的Profiles</span>
-                        <p><a href=\"StructureDefinition-Organization-twngs.html\">醫事機構-Organization TWNGS</a><br />
-                            <a href=\"StructureDefinition-Organization-gene-twngs.html\">基因檢測機構-Organization Gene TWNGS</a><br />
+                        <p><a href=\"https://build.fhir.org/ig/TWNHIFHIR/base/en/StructureDefinition-Organization-twnhibase.html\">健保署基礎-醫事機構(Organization TWNHIBASE)</a><br />
+                            <a href=\"https://build.fhir.org/ig/TWNHIFHIR/base/en/StructureDefinition-Organization-gene-twnhibase.html\">健保署基礎-基因檢測機構(Organization Gene TWNHIBASE)</a><br />
                         </p>
                     </div>
                 </div>

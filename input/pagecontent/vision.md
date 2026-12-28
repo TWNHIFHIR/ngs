@@ -10,8 +10,8 @@
     <li>基因定序檢測報告-DiagnosticReport TWNGS</li>
     <li>基因報告-DocumentReference TWNGS</li>
     <li>基因資訊-Observation TWNGS</li>
-    <li>醫事機構-Organization TWNGS</li>
-    <li>基因檢測機構-Organization Gene TWNGS</li>
+    <li>健保署基礎-醫事機構(Organization TWNHIBASE)</li>
+    <li>健保署基礎-基因檢測機構(Organization Gene TWNHIBASE)</li>
     <li>病人資訊-Patient TWNGS</li>
     <li>基因定序檢測申請項目-ServiceRequest TWNGS</li>
     <li>基因檢測檢體-Specimen TWNGS</li>

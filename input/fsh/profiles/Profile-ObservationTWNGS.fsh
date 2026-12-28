@@ -101,7 +101,7 @@ Description:    "此基因資訊-Observation TWNGS Profile說明本IG如何進�
 * interpretation ^short = "基因臨床判讀結果，醫師判讀結果"
 
 * performer 1..1 MS
-* performer only Reference(OrganizationGeneTWNGS)
+* performer only Reference(OrganizationGeneTWNHIBASE)
 * performer ^short = "基因檢測機構，衛福部公告名冊或LDTs核定函上之「案件編號」"
 
 * subject only Reference(PatientTWNGS)

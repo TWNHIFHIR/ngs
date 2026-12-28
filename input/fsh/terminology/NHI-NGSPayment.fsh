@@ -5,7 +5,7 @@ Id: nhi-ngs-payment
 Title: "NHI-健保NGS-NGS檢驗給付項目值集"
 Description: "NHI-健保NGS-NGS檢驗給付項目值集"
 * ^date = "2025-04-30"
-* ^version = "1.0.1"
+* ^version = "1.0.2"
 * ^experimental = false
 * $TWMedicalServicePayment#30301B
 * $TWMedicalServicePayment#30302B

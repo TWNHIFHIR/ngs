@@ -16,12 +16,18 @@ Target: "https://nhicore.nhi.gov.tw/ngs/StructureDefinition/Composition-twngs"
 * diagnosis.icd10cmCode -> "Composition.section.entry:condition.reference"
 * apply.mdicOrdr -> "Composition.section.entry:serviceRequest.reference"
 
-Mapping: TWNGSOrganization
-Id: TWNGSOrganization
-Title: "Mapping to TWNGS Organization"
+Mapping: TWNHIBASEOrganization
+Id: TWNHIBASEOrganization
+Title: "Mapping to TWNHIBASE Organization"
 Source: ApplyModel
-Target: "https://nhicore.nhi.gov.tw/ngs/StructureDefinition/Organization-twngs"
+Target: "https://nhicore.nhi.gov.tw/base/StructureDefinition/Organization-twnhibase"
 * hosp.hospId -> "Organization.identifier.value"
+
+Mapping: TWNHIBASEOrganizationGene
+Id: TWNHIBASEOrganizationGene
+Title: "Mapping to TWNHIBASE Organization Gene"
+Source: ApplyModel
+Target: "https://nhicore.nhi.gov.tw/base/StructureDefinition/Organization-gene-twnhibase"
 * gene.genOrg -> "Organization.identifier.value"
 
 Mapping: TWNGSObservation
@@ -32,7 +38,7 @@ Target: "https://nhicore.nhi.gov.tw/ngs/StructureDefinition/Observation-twngs"
 * gene.genTestCode -> "Observation.component.where(code.coding.code = '81247-9').valueCodeableConcept.coding.code"
 * gene.specimePathNo -> "Observation.specimen.reference"
 * gene.genOrg -> "Observation.performer.reference"
-* gene.mutationType -> "Observation.component.where(code.coding.code = '81247-9').interpretation" 
+* gene.mutationType -> "Observation.component.where(code.coding.code = '81247-9').interpretation.coding.code"
 * gene.genResult -> "Observation.valueCodeableConcept.coding.code"
 * gene.genInterpretation -> "Observation.interpretation.coding.code"
 * gene.genPdf -> "Observation.derivedFrom.reference"

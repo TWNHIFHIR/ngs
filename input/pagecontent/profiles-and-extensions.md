@@ -36,8 +36,8 @@
 
 #### Organization
 
-- [醫事機構-Organization TWNGS](StructureDefinition-Organization-twngs.html)
-- [基因檢測機構-Organization Gene TWNGS](StructureDefinition-Organization-gene-twngs.html)
+- [健保署基礎-醫事機構(Organization TWNHIBASE)](https://build.fhir.org/ig/TWNHIFHIR/base/en/StructureDefinition-Organization-twnhibase.html)
+- [健保署基礎-基因檢測機構(Organization Gene TWNHIBASE)](https://build.fhir.org/ig/TWNHIFHIR/base/en/StructureDefinition-Organization-gene-twnhibase.html)
 
 #### Patient
 

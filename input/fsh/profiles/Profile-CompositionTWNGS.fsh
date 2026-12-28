@@ -11,7 +11,7 @@ Description:    "此基因定序檢測證明文件-Composition TWNGSS Profile說
 * category from NHICaseClassification
 * subject 1..
 * date ^short = "申報日期"
-* author only Reference(OrganizationTWNGS)
+* author only Reference(OrganizationTWNHIBASE)
 * author 1..1 MS
 * title 1..1 MS
 * section 1.. MS
@@ -34,8 +34,8 @@ Description:    "此基因定序檢測證明文件-Composition TWNGSS Profile說
 * section.entry[condition] ^short = "基因定序檢測報告之疾病資訊-Condition TWNGS"
 * section.entry[condition] only Reference(ConditionTWNGS)
 
-* section.entry[gene-organization] ^short = "基因檢測機構-Organization Gene TWNGS"
-* section.entry[gene-organization] only Reference(OrganizationGeneTWNGS)
+* section.entry[gene-organization] ^short = "健保署基礎-基因檢測機構(Organization Gene TWNHIBASE)"
+* section.entry[gene-organization] only Reference(OrganizationGeneTWNHIBASE)
 
 * section.entry[observation] ^short = "基因資訊-Observation TWNGS"
 * section.entry[observation] only Reference(ObservationTWNGS)

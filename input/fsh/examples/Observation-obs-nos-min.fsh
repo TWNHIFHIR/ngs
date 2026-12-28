@@ -19,10 +19,10 @@ Usage: #example
 * effectiveDateTime = "2024-07-17"
 
 //基因檢測代碼(檢測項目)
-//* component.code.coding = http://loinc.org#21739-8 "TP53 gene mutations found [Identifier] in Blood or Tissue by Molecular genetics method Nominal"
+//* component.code.coding = http://loinc.org#21739-8 "TP53 gene mutations found [Identifier] in Blood or Tissue by Targeted gene mutation analysis Nominal"
 
 * component[gene-test-code].code.coding = http://loinc.org#81247-9 
-* component[gene-test-code].valueCodeableConcept = http://loinc.org#21739-8 "TP53 gene mutations found [Identifier] in Blood or Tissue by Molecular genetics method Nominal"
+* component[gene-test-code].valueCodeableConcept = http://loinc.org#21739-8 "TP53 gene mutations found [Identifier] in Blood or Tissue by Targeted gene mutation analysis Nominal"
 * component[gene-test-code].interpretation = http://loinc.org#LA6692-3 //"Deletion"
 
 //基因列表
@@ -118,7 +118,7 @@ Usage: #example
     <p><b>基因定序儀型號</b>：<a href=\"Device-dev-min.html\">Device/dev-min</a></p>
     <p><b>基因檢測日期</b>：2024-07-17</p>   
     <blockquote>
-        <p>基因檢測項目：TP53 gene mutations found [Identifier] in Blood or Tissue by Molecular genetics method Nominal <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> (<a href=\"http://loinc.org/\">LOINC</a>#21739-8)</span></p>
+        <p>基因檢測項目：TP53 gene mutations found [Identifier] in Blood or Tissue by Targeted gene mutation analysis Nominal <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> (<a href=\"http://loinc.org/\">LOINC</a>#21739-8)</span></p>
         <p>基因檢測列表：TP53、KEAP1、KRAS、MTAP、CDKN2A、CDKN2B、ATR、FLT1、NOTCH2、PDGFRA、PMS2、PRDM1、RAC1、RET、ALK、BRAF、EGFR、ERBB2、MET、ROS1 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> (<a href=\"http://www.genenames.org/\">HGNC Gene ID</a>)</span></p>
         <p><b>基因檢測分析結果</b>：Present <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> (<a href=\"http://loinc.org/\">LOINC Answer List LL1971-2 </a>#LA9633-4)</span></p>
     <span>

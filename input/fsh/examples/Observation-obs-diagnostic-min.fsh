@@ -18,11 +18,11 @@ Usage: #example
 * specimen.reference = "Specimen/spe-min"
 * effectiveDateTime = "2024-01-01"
 
-//* component[gene-test-code].code.coding = http://loinc.org#21636-6 "BRCA1 gene mutations found [Identifier] in Blood or Tissue by Molecular genetics method Nominal"
-//* component.code.coding = http://loinc.org#21636-6 "BRCA1 gene mutations found [Identifier] in Blood or Tissue by Molecular genetics method Nominal"
+//* component[gene-test-code].code.coding = http://loinc.org#21636-6 "BRCA1 gene mutations found [Identifier] in Blood or Tissue by Targeted gene mutation analysis Nominal"
+//* component.code.coding = http://loinc.org#21636-6 "BRCA1 gene mutations found [Identifier] in Blood or Tissue by Targeted gene mutation analysis Nominal"
 
 * component[gene-test-code].code.coding = http://loinc.org#81247-9
-* component[gene-test-code].valueCodeableConcept = http://loinc.org#21636-6 "BRCA1 gene mutations found [Identifier] in Blood or Tissue by Molecular genetics method Nominal"
+* component[gene-test-code].valueCodeableConcept = http://loinc.org#21636-6 "BRCA1 gene mutations found [Identifier] in Blood or Tissue by Targeted gene mutation analysis Nominal"
 * component[gene-test-code].interpretation = http://loinc.org#LA6692-3 //"Deletion"
 
 
@@ -33,7 +33,7 @@ Usage: #example
 * component[gene-list][0].code.coding = http://loinc.org#48018-6
 * component[gene-list][0].valueCodeableConcept = http://www.genenames.org#HGNC:3236 "EGFR"
 * component[gene-list][1].code.coding = http://loinc.org#48018-6
-* component[gene-list][1].valueCodeableConcept = http://www.genenames.org##HGNC:1100 "BRCA1"
+* component[gene-list][1].valueCodeableConcept = http://www.genenames.org#HGNC:1100 "BRCA1"
 
 * component[genomic-hgvs].code.coding = http://loinc.org#81290-9
 * component[genomic-hgvs].valueCodeableConcept = http://varnomen.hgvs.org#NC_000007.13:g.55259515T>G
@@ -61,7 +61,7 @@ Usage: #example
     <p><b>基因定序儀型號</b>：<a href=\"Device-dev-min.html\">Device/dev-min</a></p>
     <p><b>基因檢測日期</b>：2024-01-01</p>   
     <blockquote>
-        <p>基因檢測項目：BRCA1 gene mutations found [Identifier] in Blood or Tissue by Molecular genetics method Nominal <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> (<a href=\"http://loinc.org/\">LOINC</a>#21636-6)</span></p>
+        <p>基因檢測項目：BRCA1 gene mutations found [Identifier] in Blood or Tissue by Targeted gene mutation analysis Nominal <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> (<a href=\"http://loinc.org/\">LOINC</a>#21636-6)</span></p>
         <p>基因檢測列表：EGFR <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> (<a href=\"http://www.genenames.org/\">HGNC Gene ID</a>#HGNC:3236)</span></p>
         <p><b>基因檢測分析結果</b>：Present <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> (<a href=\"http://loinc.org/\">LOINC Answer List LL1971-2 </a>#LA9633-4)</span></p>
         <p><b>基因突變類型</b>：Deletion <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> （ <a href=\"http://loinc.org/\">LOINC-基因突變類型值集</a>#LA6692-3） </span></p>

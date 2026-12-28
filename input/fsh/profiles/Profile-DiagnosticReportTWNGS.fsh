@@ -14,7 +14,7 @@ Description:    "此基因定序檢測報告-DiagnosticReport TWNGSS Profile說�
 * effectiveDateTime ^short = "費用年月"
 
 * performer 1..1
-* performer only Reference(OrganizationGeneTWNGS)
+* performer only Reference(OrganizationGeneTWNHIBASE)
 * performer ^short = "基因檢測機構"
 
 * subject only Reference(PatientTWNGS)
